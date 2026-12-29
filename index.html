@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Message for Huzaifa</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        #message {
+            display: none;
+            text-align: left;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div id="question">
+
+        <h2>Before you read...</h2>
+
+        <p>
+            What is the name of our QT ma'am?
+            Only her first name (ALL IN CAPS).
+        </p>
+
+        <input type="text" id="answer" placeholder="Enter your answer">
+
+        <br>
+
+        <button onclick="checkAnswer()">Unlock Message</button>
+
+        <p id="error" style="color:red;"></p>
+
+    </div>
+
+
+    <div id="message">
+
+        <h2>Assalamu alaikum.</h2>
+
+        <p>
+        Huzaifa it's me(Z),
+
+        I just wanted to know what happened to you.
+        Like are you okay? You asked me not to reply,
+        is everything okay. Iam worried yarrr😫.
+
+        And when you said, your father is going to check
+        your whatsapp, what do you mean by that, he is not
+        physically hurting you right?
+
+        Please atleast reply something if you are reading
+        this(if not possible on WhatsApp then on email).
+        But please reply.
+
+        I can't explain what iam feeling right now,
+        iam continuously getting these negative feelings
+        as if something very bad is going to happen.
+
+        Please remember that iam with you no matter
+        what happens.
+
+        Take care, bye.
+        </p>
+
+        <h3>— Z</h3>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function checkAnswer() {
+
+    let answer = document.getElementById("answer").value;
+
+    answer = answer.trim().toUpperCase();
+
+    let correctAnswers = [
+        "SAHERA",
+        "SEHERA",
+        "SAHARA",
+        "SAHERE"
+    ];
+
+    if (correctAnswers.includes(answer)) {
+
+        document.getElementById("question").style.display = "none";
+
+        document.getElementById("message").style.display = "block";
+
+    } else {
+
+        document.getElementById("error").innerHTML =
+        "Wrong answer! Please try again.";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
